@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "alertkick": {
+      "type": "http",
+      "url": "https://mcp.alertkick.com/mcp",
+      "placement": "server"
+    }
+  }
+}

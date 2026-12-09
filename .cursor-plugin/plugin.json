@@ -1,0 +1,40 @@
+{
+  "name": "alertkick",
+  "displayName": "AlertKick",
+  "version": "1.0.0",
+  "description": "Website, API, SSL and server monitoring with on-call alerting built in. Set up uptime checks, triage alerts and incidents, add cron heartbeats and server agents, and review security events in AlertKick.",
+  "author": {
+    "name": "AlertKick",
+    "email": "ssidhu@alertkick.com"
+  },
+  "publisher": "AlertKick",
+  "homepage": "https://alertkick.com",
+  "repository": "https://github.com/alertkick/alertkick-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "alertkick",
+    "monitoring",
+    "uptime",
+    "ssl",
+    "tls",
+    "domain expiry",
+    "heartbeat",
+    "cron",
+    "server monitoring",
+    "alerts",
+    "incidents",
+    "on-call",
+    "security events",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "alertkick",
+    "monitoring",
+    "observability",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}
